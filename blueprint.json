@@ -1,0 +1,26 @@
+{
+  "name": "nextjs",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Modern Next.js 15+ App Router starter: Server Components by default, a server-only data access layer, Server Actions with zod validation, cache tags and revalidation, streaming with Suspense skeletons, auth, feature folders, shadcn/ui on Tailwind v4, safe redirects, i18n, Vitest and Playwright. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "frontend",
+    "backend",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Next.js 15+ (App Router)",
+    "React 19",
+    "Tailwind CSS v4",
+    "shadcn/ui",
+    "Drizzle + PostgreSQL (optional)",
+    "Vitest",
+    "Playwright"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in vercel/next.js examples, shadcn-ui/taxonomy and shadcn/ui, the Next.js docs on data security, caching and Server Actions, and the React docs (no code copied)"
+}
